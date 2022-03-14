@@ -5,7 +5,7 @@ Kurento 미디어 서버를 한번 더 래핑하여 구현하였기 때문에 �
 
 <br>
 
-![image](https://lab.ssafy.com/s06-webmobile1-sub2/S06P12A602/-/wikis/uploads/36d2dbf3497d8d11e9c68188b9d30974/image.png)
+![image](https://user-images.githubusercontent.com/49037411/158231057-42ffd135-4410-4d5c-b952-01385dfa2bfe.png)
 
 <br>
 
@@ -33,11 +33,11 @@ curl https://s3-eu-west-1.amazonaws.com/aws.openvidu.io/install_openvidu_latest.
    cd /opt/openvidu
    vi .env
    ```
-![image](uploads/f44f8af856eb7005e88dff9314808c5f/image.png)
+![image](https://user-images.githubusercontent.com/49037411/158231093-d1c9d6d6-ffd7-43ea-a97a-a49ddd1f0fe9.png)
 
 4. 로컬에서 도메인 접속 확인과 미디어 서버 세션 테스트
-![image](uploads/b4d0cf3d884f6633cbd7eef33159b229/image.png)
-![image](uploads/b6988b2f94ddc9e72b57ef1637ca8917/image.png)
+![image](https://user-images.githubusercontent.com/49037411/158231107-1034b4c7-ca9f-47c9-a819-9401f7249387.png)
+![image](https://user-images.githubusercontent.com/49037411/158231117-4895c447-9ff1-41a8-bfa9-25f847ceab36.png)
 
 <br>
 
