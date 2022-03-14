@@ -5,7 +5,7 @@ Kurento 미디어 서버를 한번 더 래핑하여 구현하였기 때문에 �
 
 <br>
 
-![image](uploads/36d2dbf3497d8d11e9c68188b9d30974/image.png)
+![image](https://lab.ssafy.com/s06-webmobile1-sub2/S06P12A602/-/wikis/uploads/36d2dbf3497d8d11e9c68188b9d30974/image.png)
 
 <br>
 
