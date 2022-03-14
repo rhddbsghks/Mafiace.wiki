@@ -1,6 +1,6 @@
 # Mafiace
 
-![MafiaceBanner](README.assets/MafiaceBanner.png)
+![MafiaceBanner](https://raw.githubusercontent.com/rhddbsghks/Mafiace/master/README.assets/MafiaceBanner.png)
 
 <br>
 
